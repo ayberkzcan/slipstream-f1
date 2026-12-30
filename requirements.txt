@@ -1,0 +1,5 @@
+fastf1
+pyarrow
+pandas
+confluent-kafka
+python-dotenv
