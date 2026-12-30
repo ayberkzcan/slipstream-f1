@@ -68,6 +68,8 @@ def stream_telemetry():
             except BufferError:
                 producer.poll(0.1)
 
+        producer.poll(0)
+
         if idx % 100 == 0:
             print(f"Sent {idx:,}/{len(df):,} | t={row.SessionTime:.1f}s | {row.Driver} @ {row.Speed} km/h (G{row.nGear})")
 
